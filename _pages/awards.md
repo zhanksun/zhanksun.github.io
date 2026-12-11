@@ -1,11 +1,11 @@
 ---
 layout: archive
-title: Funding and Awards
+title: Grants and Awards
 permalink: /awards/
 author_profile: true
 ---
 
-## Funding
+## Grants and Fellowships
 
 * **PI** - General Research Fund (GRF), The Hong Kong Research Grants Council, 2025-2028, HK$908,000[.](https://zhanksun.github.io/awards/)
 * **Co-PI** - Theme-based Research Fund, HKU Shenzhen Research Institutes, 2023-2027, CNY5,000,000.
@@ -27,7 +27,7 @@ author_profile: true
 * **PI** - Strategic Research Grant, City University of Hong Kong, 2019-2021, HK$100,000.
 --->
 
-## Awards
+## Awards and Honors
 * Dr Du Nan Research Impact Award, College of Business, City University of Hong Kong, 2026.
 * Outstanding Teaching Performance (**top 5% of teachers**)[,](/files/CityU-Outstanding-Teaching-MBA.pdf) City University of Hong Kong, January 2025.
 * Best Student Poster Award (Finalist)[,](/files/ZHANG_Yiran.jpg) Primary Care Ecosystem: Integrated Care for Successful Ageing, March 2024.
