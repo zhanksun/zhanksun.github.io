@@ -12,7 +12,7 @@ I am an associate professor of [Decision Analytics and Operations](https://www.c
 
 My research focuses on the modeling, analysis, and control of stochastic systems. I am particularly interested in applications arising from healthcare and smart-city operations, including (i) patient flow management in hospital emergency departments; (ii) emergency response management in the aftermath of mass-casualty events; and (iii) optimal charging strategies for battery swapping stations. 
 
-I received the Dr Du Nan Research Impact Award in 2026 for my collaboration with the Hong Kong Hospital Authority on reducing emergency department waiting times. My earlier honors include the [College Research Excellence Awards](https://zhanksun.github.io/) (2023) and [Outstanding Teaching Performance](https://zhanksun.github.io/) recognition in 2023 and 2025 (top 5% of teachers at City University of Hong Kong).
+I received the [Dr Du Nan Research Impact Award](https://www.hkubs.hku.hk/research/thought-leadership/ft-chinese-column/when-hospitals-post-wait-times-relieving-overcrowding-or-making-things-worse/) in 2026 for my collaboration with the [Hong Kong Hospital Authority on reducing emergency department waiting times](https://www.hkubs.hku.hk/research/thought-leadership/ft-chinese-column/when-hospitals-post-wait-times-relieving-overcrowding-or-making-things-worse/). My earlier honors include the [College Research Excellence Awards](https://zhanksun.github.io/) (2023) and [Outstanding Teaching Performance](https://zhanksun.github.io/) recognition in 2023 and 2025 (top 5% of teachers at City University of Hong Kong).
 
 ## Contact
 
