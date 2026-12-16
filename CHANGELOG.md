@@ -14,6 +14,17 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ## 2026-12-16
 
+### Publication corrections
+
+- Added the June 2026 JAMIA issue and page range, 33(6), 1112–1120, and corrected Marco Bijvank’s surname in the physician scheduling paper.
+
+### Academic layout
+
+- Used system fonts, navy headings, blue links, and more space between paragraphs. The mobile profile keeps the photo, biography and Follow button together.
+- Added a shared publication layout with journal and award labels. Edit the entries in `_data/publications.yml` in display order. The three sections are defined in `_pages/publications.md`.
+- Aligned dates, grant roles and honors. Switched the two math pages to SVG equations to avoid web font downloads.
+- Checked the four main pages at five viewport widths in Chrome and verified that all 37 generated HTML pages retained their link destinations.
+
 ### Page loading
 
 - Kept the original portrait and research figures. The sidebar uses a 360-pixel WebP copy of `images/profile_new.jpg`. Refresh `images/profile-360.webp` when changing the photo.

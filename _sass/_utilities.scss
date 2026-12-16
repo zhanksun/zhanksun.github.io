@@ -300,10 +300,8 @@ body:hover .visually-hidden button {
   position: relative;
   width: $navicon-width;
   height: $navicon-height;
-  background: #fff;
+  background: currentColor;
   margin: auto;
-  -webkit-transition: 0.3s;
-  transition: 0.3s;
 
   &:before,
   &:after {
@@ -312,17 +310,15 @@ body:hover .visually-hidden button {
     left: 0;
     width: $navicon-width;
     height: $navicon-height;
-    background: #fff;
-    -webkit-transition: 0.3s;
-    transition: 0.3s;
+    background: currentColor;
   }
 
   &:before {
-    top: (-2 * $navicon-height);
+    top: (-3 * $navicon-height);
   }
 
   &:after {
-    bottom: (-2 * $navicon-height);
+    bottom: (-3 * $navicon-height);
   }
 }
 

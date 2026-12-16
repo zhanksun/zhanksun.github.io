@@ -8,13 +8,11 @@
   z-index: 20;
 
   &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: 1em 1em 1em;
-    font-family: $sans-serif-narrow;
+    @include site-wrap;
+    padding-block: 0.6rem;
 
-    @include breakpoint($x-large) {
-      max-width: $x-large;
+    @include breakpoint($large) {
+      padding-block: 0.95rem;
     }
 
     nav {
@@ -43,7 +41,13 @@
   white-space: nowrap;
 
   &--lg {
-    padding-right: 2em;
+    padding-right: 1.25rem;
+    font-size: 1.12rem;
     font-weight: 700;
+    letter-spacing: -0.035em;
+
+    @include breakpoint($large) {
+      min-width: $profile-width + $column-gap;
+    }
   }
 }

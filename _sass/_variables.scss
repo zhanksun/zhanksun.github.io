@@ -14,7 +14,7 @@ $indent-var                 : 1.3em;
 
 /* system typefaces */
 $serif                      : Georgia, Times, serif;
-$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+$sans-serif                 : system-ui, -apple-system, "Segoe UI", sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* sans serif typefaces */
@@ -29,7 +29,7 @@ $calisto                    : "Calisto MT", serif;
 $garamond                   : Garamond, serif;
 
 $global-font-family         : $sans-serif;
-$header-font-family         : $sans-serif;
+$header-font-family         : $serif;
 $caption-font-family        : $serif;
 
 /* type scale */
@@ -58,8 +58,10 @@ $body-color                 : #fff;
 $background-color           : #fff;
 $code-background-color      : #fafafa;
 $code-background-color-dark : $light-gray;
-$text-color                 : $black; /*$dark-gray;*/
-$border-color               : $lighter-gray;
+$text-color                 : #283948;
+$heading-color              : #142e49;
+$muted-color                : #526579;
+$border-color               : #dce4eb;
 
 $primary-color              : #7a8288;
 $success-color              : #62c462;
@@ -93,11 +95,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
-$link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color                 : #245f8a;
+$link-color-hover           : #123e63;
+$link-color-visited         : $link-color;
+$masthead-link-color        : #374e66;
+$masthead-link-color-hover  : $link-color-hover;
 
 
 /*
@@ -123,6 +125,8 @@ $x-large                    : 1280px !default;
    Grid
    ========================================================================== */
 
+$profile-width              : 224px;
+$column-gap                 : 64px;
 $right-sidebar-width-narrow : 0px;
 $right-sidebar-width        : 0px;
 $right-sidebar-width-wide   : 0px;
@@ -151,6 +155,5 @@ $susy: (
 
 $border-radius              : 4px;
 $box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
-$navicon-width              : 28px;
-$navicon-height             : 4px;
-$global-transition          : all 0.2s ease-in-out;
+$navicon-width              : 22px;
+$navicon-height             : 2px;

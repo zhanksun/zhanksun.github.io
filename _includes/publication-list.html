@@ -1,0 +1,28 @@
+<ol class="publications">
+{% for paper in include.papers %}
+  <li>
+    <h3>
+      {% if paper.link %}<a href="{{ paper.link | escape }}">{% endif %}
+      {{ paper.title | escape }}
+      {% if paper.link %}</a>{% endif %}
+    </h3>
+    <p class="publication-authors">
+      {{ paper.authors | escape }}{% if paper.year %} ({{ paper.year }}){% endif %}
+    </p>
+    {% if paper.journal or paper.details or paper.status or paper.pdf %}
+      <p class="publication-details">
+        {% if paper.journal %}<span class="journal-label">{{ paper.journal | escape }}</span>{% endif %}
+        {% if paper.details %}<span>{{ paper.details | escape }}</span>{% endif %}
+        {% if paper.status %}<em>{{ paper.status | escape }}</em>{% endif %}
+        {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
+      </p>
+    {% endif %}
+    {% for award in paper.awards %}
+      <p class="publication-note"><span class="award-label">{{ award.label | escape }}</span> {{ award.name | escape }}</p>
+    {% endfor %}
+    {% for note in paper.notes %}
+      <div class="publication-note">{{ note | markdownify }}</div>
+    {% endfor %}
+  </li>
+{% endfor %}
+</ol>

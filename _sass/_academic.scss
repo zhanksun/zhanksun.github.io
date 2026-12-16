@@ -1,0 +1,110 @@
+// Bibliographic entries and distinctions
+.publications, .honors, .grants {
+  margin: 0;
+  padding: 0;
+  line-height: 1.52;
+  border-top: 1px solid $border-color;
+
+  > li {
+    margin: 0;
+    padding-block: 1.1rem;
+    break-inside: avoid;
+  }
+
+  > li + li { border-top: 1px solid $border-color; }
+}
+
+.publications {
+  padding-left: 1.65rem;
+
+  > li {
+    padding-left: 0.35rem;
+    &::marker {
+      color: $muted-color;
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  h3 {
+    margin: 0;
+    font: 600 1.04rem/1.4 $sans-serif;
+    letter-spacing: -0.01em;
+    a { text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  }
+
+  p { margin: 0; }
+
+  .publication-authors {
+    margin-top: 0.32em;
+    font-size: 0.92rem;
+  }
+
+  .publication-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4em 0.85em;
+    margin-top: 0.6em;
+    color: $muted-color;
+    font-size: 0.86rem;
+    a { font-weight: 600; }
+  }
+
+  .publication-note {
+    margin-top: 0.55em;
+    font-size: 0.84rem;
+    color: $muted-color;
+  }
+}
+
+.journal-label, .award-label, .grant-role {
+  display: inline-block;
+  padding: 0.12em 0.45em;
+  border-radius: 3px;
+  font-size: 0.83rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #304f69;
+  background-color: #eef3f7;
+}
+
+.award-label {
+  color: #705323;
+  background-color: #f7f2e7;
+}
+
+.grants, .honors {
+  list-style: none;
+  font-size: 0.92rem;
+  color: $muted-color;
+
+  strong {
+    font-weight: 600;
+    font-size: 1rem;
+    color: $heading-color;
+  }
+
+  time, .grant-period {
+    display: block;
+    color: $muted-color;
+    font-size: 0.86rem;
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 0.3em;
+  }
+
+  @include breakpoint($small) {
+    li {
+      position: relative;
+      padding-left: 8.25rem;
+    }
+
+    time, .grant-period {
+      position: absolute;
+      left: 0;
+      max-width: 7.5rem;
+      line-height: 1.52rem;
+    }
+  }
+}

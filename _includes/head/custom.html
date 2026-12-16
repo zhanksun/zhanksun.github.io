@@ -33,7 +33,8 @@
       }
     });
   </script>
-  <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+  {% comment %}Render equations as SVG so the two math pages need no web fonts.{% endcomment %}
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-MML-AM_SVG' async></script>
 {% endif %}
 
 <!-- end custom head snippets -->

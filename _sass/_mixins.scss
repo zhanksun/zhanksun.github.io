@@ -2,6 +2,19 @@
    MIXINS
    ========================================================================== */
 
+// Keep the masthead, content and footer on the same margins.
+@mixin site-wrap {
+  width: 100%;
+  max-width: 840px;
+  margin-inline: auto;
+  padding-inline: 5%;
+
+  @include breakpoint($large) {
+    max-width: 1160px;
+    padding-inline: 40px;
+  }
+}
+
 %tab-focus {
   /* Default*/
   outline: thin dotted $warning-color;

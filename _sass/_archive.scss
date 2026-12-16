@@ -3,26 +3,32 @@
    ========================================================================== */
 
 .archive {
-  margin-bottom: 2em;
+  > .page__title + h2 { margin-top: 1.15em; }
 
-  @include breakpoint($medium) {
-    @include span(12 of 12);
-  }
+  > .list__item {
+    padding-block: 1.45rem;
+    border-top: 1px solid $border-color;
 
-  @include breakpoint($large) {
-    @include span(10 of 12 last);
-    @include prefix(0.5 of 12);
-  }
+    .archive__item-title {
+      margin: 0 0 0.3em;
+      font-size: 1.15em;
+      font-family: $sans-serif;
+      line-height: 1.35;
+      font-weight: 600;
 
-  a {
-    text-decoration: underline;
+      a { text-decoration: none; }
+      a:hover { text-decoration: underline; }
+    }
 
-    &:hover {
-      text-decoration: underline;
+    .archive__item > p, .archive__item-excerpt p {
+      margin: 0.5em 0 0;
+    }
 
-      img {
-        box-shadow: 0 0 10px rgba(#000, 0.25);
-      }
+    .archive__item-excerpt { font-size: 1rem; }
+
+    .archive__item-title + p {
+      color: $muted-color;
+      font-size: 0.88em;
     }
   }
 }
