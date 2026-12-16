@@ -38,12 +38,10 @@ author_profile: true
     1. So-what: ED surging plan
     1. [The Science Behind Proper Staffing](/files/The Science Behind Proper Staffing.pdf)
     1. [Building a Smarter Staffing Model](/files/Building a Smarter Staffing Model.pdf)
-2. Low acuity patients delay high acuity patients [\[PDF\]](https://ssrn.com/abstract=3095039)
-3. Patient LWBS in emergency departments [\[PDF\]](/files/NONLINEAR PROGRAMMING METHOD FOR DYNAMIC PROGRAMMING.pdf)
+2. Patient LWBS in emergency departments [\[PDF\]](/files/NONLINEAR PROGRAMMING METHOD FOR DYNAMIC PROGRAMMING.pdf)
     * Doubly-censored data
     * What are the driving factors? Of course, waiting time; but what else? Social injustice? Chaotic environment?
     * From Larson 1087, Skips and Slips: At least three attributes other than queueing delay paly key roles in a customer's queueing experiene: social justice, queueing environment, and feedback about delays.
-    * A discrete choice dynamic programming model [\[PDF\]](https://web.stanford.edu/~chand04/papers/eos_paper.pdf)
     * Structural Estimation of Callers' Delay Sensitivity in Call
 Centers [\[PDF\]](/files/MS_2013_Aksin_Ata_Emadi_Su_Structural estimation.pdf)
 
