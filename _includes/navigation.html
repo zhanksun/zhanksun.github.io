@@ -1,0 +1,40 @@
+<script>
+  (function () {
+    const nav = document.getElementById('site-nav');
+    const menu = nav.querySelector('button');
+    const visible = nav.querySelector('.visible-links');
+    const overflow = nav.querySelector('.hidden-links');
+    const follow = document.querySelector('.author__urls-wrapper button');
+
+    function setMenu(open) {
+      overflow.classList.toggle('hidden', !open);
+      menu.classList.toggle('close', open);
+      menu.setAttribute('aria-expanded', open);
+    }
+
+    function fitLinks() {
+      setMenu(false);
+      while (overflow.firstElementChild) {
+        visible.append(overflow.firstElementChild);
+      }
+      const width = nav.clientWidth;
+      menu.classList.toggle('hidden', visible.offsetWidth <= width);
+      const gap = parseFloat(getComputedStyle(document.documentElement).fontSize);
+      const available = menu.offsetWidth ? width - menu.offsetWidth - gap : width;
+      while (visible.childElementCount > 1 && visible.offsetWidth > available) {
+        overflow.prepend(visible.lastElementChild);
+      }
+    }
+
+    menu.addEventListener('click', () => setMenu(overflow.classList.contains('hidden')));
+    fitLinks();
+    window.addEventListener('resize', fitLinks);
+
+    if (follow) {
+      follow.setAttribute('aria-expanded', 'false');
+      follow.addEventListener('click', () => {
+        follow.setAttribute('aria-expanded', follow.getAttribute('aria-expanded') !== 'true');
+      });
+    }
+  })();
+</script>

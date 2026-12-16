@@ -1,4 +1,9 @@
-<script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% comment %}Keep the theme's jQuery plugins for lightboxes, embedded media and Staticman forms.{% endcomment %}
+{% if page.image_popup or content contains '<iframe' or content contains '<embed' or content contains '<object' or site.comments.provider == 'staticman' %}
+  <script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% else %}
+  {% include navigation.html %}
+{% endif %}
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}

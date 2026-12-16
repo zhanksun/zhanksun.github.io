@@ -12,6 +12,17 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 - why it changed
 - any verification or follow-up needed
 
+## 2026-12-16
+
+### Page loading
+
+- Kept the original portrait and research figures. The sidebar uses a 360-pixel WebP copy of `images/profile_new.jpg`. Refresh `images/profile-360.webp` when changing the photo.
+- Added lossless WebP copies of 15 figures in two research posts and deferred loading the later figures. All 15 copies matched the originals pixel for pixel.
+- Replaced common icon fonts with inline SVGs, removed delayed page fades, and used a small menu script on ordinary pages. Set `image_popup: true` on pages that need the theme's image viewer, as in `_pages/awards.md`.
+- Removed missing app icon references, used the existing multi-size favicon, and reduced the portrait size on screens narrower than 360 pixels.
+- Built with Jekyll 3.10.0 in a temporary environment. The original homepage HTML matched the live site byte for byte. All 41 generated HTML documents retained their text and link targets. Checked navigation, Follow and the awards viewer in Chrome.
+- In three cold loads per viewport at 1.6 Mbps, 100 ms latency and 4× CPU slowdown, median Largest Contentful Paint fell from 3.01 s to 0.45 s at 1440 px and from 2.44 s to 0.44 s at 390 px. These are local measurements.
+
 ## 2026-06-28
 
 ### Performance

@@ -17,10 +17,10 @@ tags:
 * Can we model it using a finite-time CTMC? Or, **is it necessary?**
 * Arena: simulation
 
-<img src="/Research/AveragePPH.PNG" width="560">
-<img src="/Research/Arena.PNG" width="560">
-<img src="/Research/MD009.PNG" width="560">
-<img src="/Research/MD009-32.PNG" width="560">
+<img src="/Research/AveragePPH.webp" width="560" height="323">
+<img src="/Research/Arena.webp" width="560" height="154" loading="lazy">
+<img src="/Research/MD009.webp" width="560" height="294" loading="lazy">
+<img src="/Research/MD009-32.webp" width="560" height="298" loading="lazy">
 
 
 #### Statistical modeling (Poisson regression)
@@ -33,13 +33,13 @@ A plot from the above reference:
 
 
 ### Empirical plots
-<img src="/Research/Shifts.PNG" width="800">
-<img src="/Research/Arrival_PPH.png" width="700">
-<img src="/Research/Dist_MD_activity.png" width="500">
-<img src="/Research/MD_activity_6.png" width="500">
-<img src="/Research/MD_activity_7.png" width="500">
-<img src="/Research/MD_activity_FT.png" width="500">
-<img src="/Research/MD_activity_8.png" width="500">
+<img src="/Research/Shifts.webp" width="800" height="353" loading="lazy">
+<img src="/Research/Arrival_PPH.webp" width="700" height="411" loading="lazy">
+<img src="/Research/Dist_MD_activity.webp" width="500" height="291" loading="lazy">
+<img src="/Research/MD_activity_6.webp" width="500" height="326" loading="lazy">
+<img src="/Research/MD_activity_7.webp" width="500" height="327" loading="lazy">
+<img src="/Research/MD_activity_FT.webp" width="500" height="310" loading="lazy">
+<img src="/Research/MD_activity_8.webp" width="500" height="303" loading="lazy">
 
 
 I updated the estimates of arrival rates and PPH. There are some days that the information system is down. Hence, the recorded data are probamatic. The following days are removed from the estimates:
@@ -48,6 +48,6 @@ I updated the estimates of arrival rates and PPH. There are some days that the i
 All of them are 12:00 am on Thursdays, hence, I believe this is the scheduled maintenance time. Correspondingly, only the shifts S13, S14, and S15 are affected.
 
 #### Probability of another round of reassess
-<img src="/Research/R_probability.PNG" width="500">
+<img src="/Research/R_probability.webp" width="500" height="312" loading="lazy">
 
 Hence, the probability of going another round of test is 33.95%, i.e., 1/3.

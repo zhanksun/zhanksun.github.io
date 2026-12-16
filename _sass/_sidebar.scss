@@ -91,6 +91,11 @@
     object-position: center 30%;
     border-radius: 50%;
 
+    @media (max-width: 359px) {
+      width: 110px;
+      height: 110px;
+    }
+
     @include breakpoint($large) {
       padding: 0;
       border: 1px solid $border-color;
@@ -156,6 +161,10 @@
 
   button {
     margin-bottom: 0;
+
+    &[aria-expanded="true"] + .author__urls {
+      display: block;
+    }
 
     @include breakpoint($large) {
       display: none;
