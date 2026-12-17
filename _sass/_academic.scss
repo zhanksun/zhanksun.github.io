@@ -120,3 +120,21 @@
 }
 
 .grants .grant-role { margin-right: 0.3em; }
+
+.page__content .profile-contact {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.4em 1em;
+  margin: 0;
+
+  dt, dd {
+    margin: 0;
+    font-size: inherit;
+  }
+
+  @media (max-width: 400px) {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+    dd + dt { margin-top: 0.65em; }
+  }
+}

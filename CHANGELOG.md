@@ -14,6 +14,10 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ## 2026-12-17
 
+### About Me
+
+- Shortened the introduction and grouped research interests, education, and contact details under separate headings. Highlighted the Hospital Authority collaboration and linked the 2026 award to Grants and Awards.
+
 ### Publications, grants and awards
 
 - Linked the 2023 College Research Excellence and 2017 Outstanding Reviewer awards to smaller web copies for faster downloads. Both original PDFs remain at their existing paths.
