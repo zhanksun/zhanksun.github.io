@@ -20,7 +20,7 @@ image_popup: true
 * <span class="grant-period">2016–2018</span> **Predicting Triage Standing Orders in Hospital Emergency Departments**<br>Start-Up Grant <span class="grant-role">PI</span> <span class="grant-funding">City University of Hong Kong · HK$300,000</span>
 * <span class="grant-period">2016–2017</span> **Process Improvements at Hospital Emergency Departments**<br>Research Catalyst Funds <span class="grant-role">PI</span> <span class="grant-funding">O'Brien Institute for Public Health, Alberta, Canada</span>
 * <time>2014</time> **Eyes High Postdoctoral Fellowship**<br>University of Calgary
-* <time>2013</time> **Graduate Student Transportation Grant**<br>the University of North Carolina at Chapel Hill
+* <time>2013</time> **Graduate Student Transportation Grant**<br>The University of North Carolina at Chapel Hill
 * <time>2012</time> **Graduate Student Fellowship**<br>Statistical and Applied Mathematical Sciences Institute (SAMSI)
 {: .grants}
 
