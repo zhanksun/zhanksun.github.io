@@ -16,6 +16,7 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ### About Me
 
+- Combined the biography under one heading and tightened homepage spacing. Restored the Alberta collaboration and earlier honors, and added the industry donation for EV charging and battery swapping research. Checked ten screen widths and kept the existing section links.
 - Shortened the introduction and grouped research interests, education, and contact details under separate headings. Highlighted the Hospital Authority collaboration and linked the 2026 award to Grants and Awards.
 
 ### Publications, grants and awards

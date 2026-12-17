@@ -121,11 +121,33 @@
 
 .grants .grant-role { margin-right: 0.3em; }
 
+// Keep the homepage biography compact without changing article spacing.
+#main.about-page {
+  margin-block: 1rem 1.75rem;
+  @include breakpoint($large) { margin-top: 1.75rem; }
+}
+
+.about-page {
+  .sidebar { margin-bottom: 1rem; }
+  .page__title { margin-bottom: 0.4em; }
+
+  .page__content {
+    line-height: 1.55;
+
+    p, ul { margin: 0 0 0.85em; }
+    #research-interests { margin-bottom: 0.4em; }
+    ul { padding-left: 1.35em; }
+    li { margin-bottom: 0.2em; }
+  }
+}
+
 .page__content .profile-contact {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
-  gap: 0.4em 1em;
+  gap: 0.25em 1em;
   margin: 0;
+  border-top: 1px solid $border-color;
+  padding-top: 0.75em;
 
   dt, dd {
     margin: 0;
