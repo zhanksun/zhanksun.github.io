@@ -29,12 +29,12 @@ image_popup: true
 * <time datetime="2026">2026</time> **Dr Du Nan Research Impact Award**<br>College of Business, City University of Hong Kong
 * <time datetime="2025">2025</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching-MBA-web.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
 * <time datetime="2024">2024</time> **[Best Student Poster Award](/files/ZHANG_Yiran.jpg)** <span class="award-label">Finalist</span><br>Primary Care Ecosystem: Integrated Care for Successful Ageing
-* <time datetime="2023">2023</time> **[College Research Excellence Awards](/files/CREA2024.pdf)**<br>College of Business, City University of Hong Kong
+* <time datetime="2023">2023</time> **[College Research Excellence Awards](/files/CREA2024-web.pdf)**<br>College of Business, City University of Hong Kong
 * <time datetime="2023">2023</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching-web.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
 * <time datetime="2022">2022</time> **Best Student Paper Competition** <span class="award-label">Second Place</span><br>POMS-Hong Kong International Conference
 * <time datetime="2021">2021</time> **INFORMS Service Science Best Cluster Paper Award** <span class="award-label">Finalist</span>
 * <time datetime="2020">2020</time> **[Best Service Science Student Paper Award](/files/ICSS2020BestServiceScienceStudentPaperAward.pdf)** <span class="award-label">Winner</span><br>INFORMS Conference on Service Science
-* <time datetime="2017">2017</time> **[Outstanding Reviewer](/files/OutstandingAward-EJOR.pdf)**<br>European Journal of Operational Research
+* <time datetime="2017">2017</time> **[Outstanding Reviewer](/files/OutstandingAward-EJOR-web.pdf)**<br>European Journal of Operational Research
 * <time datetime="2013">2013</time> **[Excellence in Teaching Award](/files/UNC-Teaching-Award.pdf)**<br>The University of North Carolina at Chapel Hill
 * <time datetime="2012">2012</time> **INFORMS Future Academician Colloquium** <span class="award-label">Nominated and selected</span>
 * <time datetime="2010">2010</time> **[George E. Nicholson Award](/files/UNC-Nicholson-Award.pdf)**<br>The University of North Carolina at Chapel Hill
