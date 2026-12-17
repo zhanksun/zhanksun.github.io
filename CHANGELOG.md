@@ -16,6 +16,7 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ### Grants and awards
 
+- Show only the year for each award and reduce padding in both lists to 0.8rem. Publication spacing stays at 1.1rem.
 - Added PI labels to the four previously unlabeled grants spanning 2016–2021.
 - Removed extra paragraph spacing that GitHub Pages added after single dates in Grants and Fellowships and Awards and Honors.
 
