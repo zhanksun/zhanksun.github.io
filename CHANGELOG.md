@@ -12,6 +12,13 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 - why it changed
 - any verification or follow-up needed
 
+## 2026-12-17
+
+### Grants and awards
+
+- Added PI labels to the four previously unlabeled grants spanning 2016–2021.
+- Removed extra paragraph spacing that GitHub Pages added after single dates in Grants and Fellowships and Awards and Honors.
+
 ## 2026-12-16
 
 ### Publication corrections

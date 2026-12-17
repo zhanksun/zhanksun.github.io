@@ -80,6 +80,9 @@
   font-size: 0.92rem;
   color: $muted-color;
 
+  // GitHub Pages can wrap the text after a <time> element in a paragraph.
+  > li > time + p { margin: 0; }
+
   strong {
     font-weight: 600;
     font-size: 1rem;
