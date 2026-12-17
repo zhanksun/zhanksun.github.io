@@ -14,9 +14,10 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ## 2026-12-17
 
-### Grants and awards
+### Publications, grants and awards
 
-- Show only the year for each award and reduce padding in both lists to 0.8rem. Publication spacing stays at 1.1rem.
+- Added verified project titles and direct links to the six Hong Kong RGC records. The 2019–2021 Strategic Research Grant still needs a confirmed project title.
+- Show only the year for each award and use 0.8rem vertical padding for publications, grants and awards.
 - Added PI labels to the four previously unlabeled grants spanning 2016–2021.
 - Removed extra paragraph spacing that GitHub Pages added after single dates in Grants and Fellowships and Awards and Honors.
 

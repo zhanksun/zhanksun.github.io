@@ -18,7 +18,6 @@
   padding-left: 1.65rem;
 
   > li {
-    padding-block: 1.1rem;
     padding-left: 0.35rem;
     &::marker {
       color: $muted-color;
@@ -112,3 +111,12 @@
     }
   }
 }
+
+// Keep the project link and amount together when grant details wrap.
+.grant-funding {
+  display: block;
+
+  @include breakpoint($small) { display: inline-block; }
+}
+
+.grants .grant-role { margin-right: 0.3em; }
