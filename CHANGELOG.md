@@ -16,6 +16,7 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ### Publications, grants and awards
 
+- Linked the 2025 and 2023 teaching awards to smaller 220 dpi web copies. The original 400 dpi PDFs remain at their existing paths.
 - Added verified project titles and direct links to the six Hong Kong RGC records. The 2019–2021 Strategic Research Grant still needs a confirmed project title.
 - Show only the year for each award and use 0.8rem vertical padding for publications, grants and awards.
 - Added PI labels to the four previously unlabeled grants spanning 2016–2021.

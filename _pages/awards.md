@@ -27,10 +27,10 @@ image_popup: true
 ## Awards and Honors
 
 * <time datetime="2026">2026</time> **Dr Du Nan Research Impact Award**<br>College of Business, City University of Hong Kong
-* <time datetime="2025">2025</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching-MBA.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
+* <time datetime="2025">2025</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching-MBA-web.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
 * <time datetime="2024">2024</time> **[Best Student Poster Award](/files/ZHANG_Yiran.jpg)** <span class="award-label">Finalist</span><br>Primary Care Ecosystem: Integrated Care for Successful Ageing
 * <time datetime="2023">2023</time> **[College Research Excellence Awards](/files/CREA2024.pdf)**<br>College of Business, City University of Hong Kong
-* <time datetime="2023">2023</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
+* <time datetime="2023">2023</time> **[Outstanding Teaching Performance](/files/CityU-Outstanding-Teaching-web.pdf)** <span class="award-label">Top 5% of teachers</span><br>City University of Hong Kong
 * <time datetime="2022">2022</time> **Best Student Paper Competition** <span class="award-label">Second Place</span><br>POMS-Hong Kong International Conference
 * <time datetime="2021">2021</time> **INFORMS Service Science Best Cluster Paper Award** <span class="award-label">Finalist</span>
 * <time datetime="2020">2020</time> **[Best Service Science Student Paper Award](/files/ICSS2020BestServiceScienceStudentPaperAward.pdf)** <span class="award-label">Winner</span><br>INFORMS Conference on Service Science
