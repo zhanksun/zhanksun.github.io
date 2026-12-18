@@ -12,6 +12,12 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 - why it changed
 - any verification or follow-up needed
 
+## 2026-12-18
+
+### About Me
+
+- Moved education before research interests and grouped the impact award, industry donation, and JAMIA study under Recent News. Checked the compact layout at ten screen widths.
+
 ## 2026-12-17
 
 ### About Me

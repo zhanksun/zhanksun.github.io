@@ -138,6 +138,41 @@
     #research-interests { margin-bottom: 0.4em; }
     ul { padding-left: 1.35em; }
     li { margin-bottom: 0.2em; }
+
+    #recent-news {
+      margin: 0.95em 0 0.55em;
+      padding: 0;
+      border: 0;
+      font-size: 1.22em;
+    }
+
+    .recent-news {
+      padding: 0;
+      list-style: none;
+
+      li { margin-bottom: 0.55em; }
+      .news-date {
+        display: inline-block;
+        margin-right: 0.45em;
+        color: $muted-color;
+        font-size: 0.86em;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+
+      @include breakpoint($small) {
+        li {
+          position: relative;
+          padding-left: 5.1em;
+        }
+
+        .news-date {
+          position: absolute;
+          left: 0;
+          line-height: 1.55rem;
+        }
+      }
+    }
   }
 }
 
