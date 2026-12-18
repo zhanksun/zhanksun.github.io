@@ -52,6 +52,12 @@
     a { font-weight: 600; }
   }
 
+  // Let both downloads wrap together on a narrow screen.
+  .publication-links {
+    display: inline-flex;
+    column-gap: inherit;
+  }
+
   .publication-note {
     margin-top: 0.55em;
     font-size: 0.84rem;

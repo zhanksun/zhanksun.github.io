@@ -1,6 +1,8 @@
 # Entries are displayed in the order listed. Use Markdown for links in notes.
+# Each bibtex key names its citation file (files/bibtex/<key>.bib) and article anchor.
 journal_papers:
   - title: "Patient Triage and Prioritization Under Austere Conditions"
+    bibtex: sun2018triage
     authors: "Sun, Z., Argon, N.T., and Ziya, S."
     year: 2018
     journal: "Management Science"
@@ -12,6 +14,7 @@ journal_papers:
       - "Featured by [Management Science Review](https://www.informs.org/Blogs/ManSci-Blogs/Management-Science-Review/Patient-Triage-and-Prioritization-Under-Austere-Conditions)"
 
   - title: "Topic Modeling on Triage Notes with Semiorthogonal Nonnegative Matrix Factorization"
+    bibtex: li2021triage
     authors: "Li, Y., Zhu, R., Qu, A., Ye, H., and Sun, Z."
     year: 2021
     journal: "Journal of the American Statistical Association"
@@ -20,6 +23,7 @@ journal_papers:
     pdf: "/files/JASA_Triage_Notes.pdf"
 
   - title: "An Integrated Smart Home Energy Management Model Based on a Pyramid Taxonomy for Residential Houses with Photovoltaic-Battery Systems"
+    bibtex: zheng2021energy
     authors: "Zheng, Z., Sun, Z., Pan, J., and Luo, X."
     year: 2021
     journal: "Applied Energy"
@@ -27,6 +31,7 @@ journal_papers:
     link: "https://doi.org/10.1016/j.apenergy.2021.117159"
 
   - title: "Managing Self-Replicating Innovative Goods"
+    bibtex: hu2022replicating
     authors: "Hu, B. and Sun, Z."
     year: 2022
     journal: "Management Science"
@@ -35,6 +40,7 @@ journal_papers:
     pdf: "/files/MS-replication-final.pdf"
 
   - title: "When to Triage in Service Systems with Hidden Customer Class Identities?"
+    bibtex: sun2022triage
     authors: "Sun, Z., Argon, N.T., and Ziya, S."
     year: 2022
     journal: "Production and Operations Management"
@@ -43,6 +49,7 @@ journal_papers:
     pdf: "/files/Sun-Argon-Ziya-Arrival-POM.pdf"
 
   - title: "Scheduling of Physicians with Time-Varying Productivity Levels in Emergency Departments"
+    bibtex: zaerpour2022scheduling
     authors: "Zaerpour, F., Bijvank, M., Ouyang, H., and Sun, Z."
     year: 2022
     journal: "Production and Operations Management"
@@ -51,6 +58,7 @@ journal_papers:
     pdf: "/files/Physician_Rostering_POM.pdf"
 
   - title: "The Impact of Emergency Department Crowding on Admission Decisions and Patient Outcomes"
+    bibtex: ouyang2022crowding
     authors: "Ouyang, H., Wang, J., Sun, Z., and Lang, E."
     year: 2022
     journal: "American Journal of Emergency Medicine"
@@ -59,6 +67,7 @@ journal_papers:
     pdf: "/files/ED_crowding_impact.pdf"
 
   - title: "Physician Scheduling for Emergency Departments Under Time-Varying Demand and Patient Return"
+    bibtex: wang2023scheduling
     authors: "Wang, Z., Liu, R., Sun, Z."
     year: 2023
     journal: "IEEE Transactions on Automation Science and Engineering"
@@ -67,6 +76,7 @@ journal_papers:
     pdf: "/files/Physician_Scheduling_with_Patient_Return.pdf"
 
   - title: "Who Is Next: Patient Prioritization Under Emergency Department Blocking"
+    bibtex: li2023prioritization
     authors: "Li, W., Sun, Z., and Hong, L.J."
     year: 2023
     journal: "Operations Research"
@@ -75,6 +85,7 @@ journal_papers:
     pdf: "/files/Waiting_Time_Puzzle_final.pdf"
 
   - title: "A Complexity-Based Measure for Emergency Department Crowding"
+    bibtex: taiwo2024complexity
     authors: "Taiwo, E., Zaerpour, F., Menezes, M., Sun, Z."
     year: 2024
     journal: "International Journal of Operations and Production Management"
@@ -82,6 +93,7 @@ journal_papers:
     link: "https://doi.org/10.1108/IJOPM-12-2022-0792"
 
   - title: "Emergency Care Efficiency vs. Quality: Uncovering Hidden Consequences of Fast-Track Routing Decisions"
+    bibtex: hao2025efficiency
     authors: "Hao, S., Sun, Z., Xu, Y."
     year: 2025
     journal: "Manufacturing & Service Operations Management"
@@ -95,6 +107,7 @@ journal_papers:
         name: "Best Student Paper Competition, 2022 POMS-HK International Conference"
 
   - title: "Air Corridor Planning for Urban Drone Delivery: Complexity Analysis and Comparison via Multi-Commodity Network Flow and Graph Search"
+    bibtex: he2025corridor
     authors: "He, X., Li, L., Mo, Y., Sun, Z., and Qin, S.J."
     year: 2025
     journal: "Transportation Research Part E: Logistics and Transportation Review"
@@ -103,6 +116,7 @@ journal_papers:
     pdf: "/files/TRE_Corridor_Planning_Drone.pdf"
 
   - title: "Impact of Announced Wait Time Information on Emergency Department Overcrowding Mitigation: A Simulation Study"
+    bibtex: zou2026wait
     authors: "Zou, C., Zhang, Y., Ouyang, H., Sun, Z."
     journal: "Journal of the American Medical Informatics Association"
     details: "June 2026, 33(6), 1112–1120"
@@ -112,6 +126,7 @@ journal_papers:
       - "Ouyang, H., Sun, Z., [When Hospitals Post Wait Times: Relieving Overcrowding or Making Things Worse?](https://www.hkubs.hku.hk/research/thought-leadership/ft-chinese-column/when-hospitals-post-wait-times-relieving-overcrowding-or-making-things-worse/). Financial Times (in Chinese), April 16, 2026."
 
   - title: "Time-Varying Physician Productivity and Implications for Emergency Department Modeling and Staffing"
+    bibtex: sun2026productivity
     authors: "Sun, Z., Liu, R., Ouyang, H."
     year: 2026
     journal: "Manufacturing & Service Operations Management"
@@ -120,6 +135,7 @@ journal_papers:
     pdf: "/files/ED_Modeling_PPH.pdf"
 
   - title: "Degradation-Aware Model Predictive Control for Battery Swapping Stations under Energy Arbitrage"
+    bibtex: li2026degradation
     authors: "Li, R., Chen, Z., Guo, Z., Guo, R., Sun, Z., Yao, J., Gao, S., Ma, J."
     year: 2026
     journal: "IEEE Transactions on Automation Science and Engineering"
@@ -127,6 +143,7 @@ journal_papers:
     link: "https://doi.org/10.1109/TASE.2026.3749102"
 
   - title: "When Peak Usage Becomes Capacity: Optimal Charging for Battery Swapping Stations Under Demand Charges"
+    bibtex: li2026peak
     authors: "Li, Z., Ouyang, H., Sun, Z., Yuan, Q."
     year: 2026
     status: "Submitted"
@@ -134,12 +151,14 @@ journal_papers:
     pdf: "/files/BSS_with_DC.pdf"
 
   - title: "Battery-Swapping Station Operation Under Forecast Uncertainty: A Scenario-Based Stochastic MPC Framework"
+    bibtex: guo2026forecast
     authors: "Guo, Z., Gao, S., Chen, Z., Sun, Z., Ma, J."
     year: 2026
     status: "Submitted"
 
 teaching_cases:
   - title: "Optimization of Paratransit Service in Hong Kong"
+    bibtex: ouyang2026paratransit
     authors: "Huiyin Ouyang, Zhankun Sun, Lung Michael Chan"
     year: 2026
     details: "Paratransit Service. Ref. No.: 25/832C"
@@ -147,15 +166,19 @@ teaching_cases:
 
 working_papers:
   - title: "Physician Discretion at Shift Boundaries: How Familiarity Shapes Patient Pick-Up and Handoffs in the Emergency Department"
+    bibtex: zhang2026discretion
     authors: "Zhang, Y., Lu, LX., Ouyang, H., Sun, Z."
     year: 2026
 
   - title: "Priority Scheduling When Job Type Information Is Not Free"
+    bibtex: wangpriority
     authors: "Wang, J., Ouyang, H., Sun, Z."
 
   - title: "Accurate Modeling and Simulation of Emergency Department Operations"
+    bibtex: zousimulation
     authors: "Zou, C., Sun, Z."
 
   - title: "Design of Specialist Response Policies in Hospital Emergency Departments"
+    bibtex: zhu2025specialist
     authors: "Zhu, C., Kucukyazici, B., Sun, Z."
     year: 2025

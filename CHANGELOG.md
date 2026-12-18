@@ -14,6 +14,10 @@ Add new entries at the top of the dated log. Keep each entry short, and include:
 
 ## 2026-12-18
 
+### Publications
+
+- Added a downloadable BibTex citation to each journal paper, teaching case, and working paper. To add a citation, set its `bibtex` key in `_data/publications.yml` and save the corresponding entry in `files/bibtex/<key>.bib`.
+
 ### About Me
 
 - Moved education before research interests and grouped the impact award, industry donation, and JAMIA study under Recent News. Checked the compact layout at ten screen widths.

@@ -1,6 +1,6 @@
 <ol class="publications">
 {% for paper in include.papers %}
-  <li>
+  <li{% if paper.bibtex %} id="{{ paper.bibtex | escape }}"{% endif %}>
     <h3>
       {% if paper.link %}<a href="{{ paper.link | escape }}">{% endif %}
       {{ paper.title | escape }}
@@ -9,12 +9,17 @@
     <p class="publication-authors">
       {{ paper.authors | escape }}{% if paper.year %} ({{ paper.year }}){% endif %}
     </p>
-    {% if paper.journal or paper.details or paper.status or paper.pdf %}
+    {% if paper.journal or paper.details or paper.status or paper.pdf or paper.bibtex %}
       <p class="publication-details">
         {% if paper.journal %}<span class="journal-label">{{ paper.journal | escape }}</span>{% endif %}
         {% if paper.details %}<span>{{ paper.details | escape }}</span>{% endif %}
         {% if paper.status %}<em>{{ paper.status | escape }}</em>{% endif %}
-        {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
+        {% if paper.pdf or paper.bibtex %}
+          <span class="publication-links">
+            {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
+            {% if paper.bibtex %}<a href="{{ '/files/bibtex/' | append: paper.bibtex | append: '.bib' | relative_url }}" download aria-label="BibTex citation for {{ paper.title | escape }}">BibTex</a>{% endif %}
+          </span>
+        {% endif %}
       </p>
     {% endif %}
     {% for award in paper.awards %}
