@@ -18,8 +18,6 @@ My research focuses on the modeling, analysis, and control of stochastic systems
 - **Emergency Response** — Mass-casualty triage and resource allocation.
 - **Smart-City Operations** — Optimal charging strategies for EV battery swapping stations.
 
-In Canada, I worked with [Alberta Health Services](https://www.albertahealthservices.ca/) and local emergency departments.
-
 ## Recent News
 
 - <span class="news-date">Dec 2026</span> I received the [Dr Du Nan Research Impact Award](/awards/#awards-and-honors) for my work with the Hong Kong Hospital Authority on [reducing emergency department waiting times](https://www.hkubs.hku.hk/research/thought-leadership/ft-chinese-column/when-hospitals-post-wait-times-relieving-overcrowding-or-making-things-worse/).
