@@ -8,9 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Associate Professor of [Decision Analytics and Operations](https://www.cb.cityu.edu.hk/profile/zhanksun) and [MBA&nbsp;Program&nbsp;Director](https://mba.cb.cityu.edu.hk/mba-community/staff-members) in the College of Business at City University of Hong Kong.
-
-I earned my Ph.D. in Statistics and Operations Research from [The University of North Carolina at Chapel&nbsp;Hill](https://www.unc.edu/) in 2014 and my bachelor's degree in Industrial Engineering from [Tsinghua University](https://www.tsinghua.edu.cn/en/) in 2009.
+I am an Associate Professor of [Decision Analytics and Operations](https://www.cb.cityu.edu.hk/profile/zhanksun) and [MBA&nbsp;Program&nbsp;Director](https://mba.cb.cityu.edu.hk/mba-community/staff-members) in the College of Business at City University of Hong Kong. I earned my Ph.D. in Statistics and Operations Research from [The University of North Carolina at Chapel&nbsp;Hill](https://www.unc.edu/) in 2014 and my bachelor's degree in Industrial Engineering from [Tsinghua University](https://www.tsinghua.edu.cn/en/) in 2009.
 {: #education}
 
 My research focuses on the modeling, analysis, and control of stochastic systems.
