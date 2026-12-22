@@ -19,7 +19,7 @@
         {% if paper.pdf or show_bibtex %}
           <span class="publication-links">
             {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
-            {% if show_bibtex %}<a href="{{ '/publications/bibtex/' | relative_url }}#{{ paper.bibtex | escape }}" target="_blank" rel="noopener" aria-label="BibTeX citation for {{ paper.title | escape }} (opens in a new tab)">BibTeX</a>{% endif %}
+            {% if show_bibtex %}<a href="{{ '/publications/bibtex/' | relative_url }}#{{ paper.bibtex | escape }}" aria-label="BibTeX citation for {{ paper.title | escape }}">BibTeX</a>{% endif %}
           </span>
         {% endif %}
       </p>
