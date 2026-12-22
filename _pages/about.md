@@ -28,8 +28,6 @@ I received the [College Research Excellence Award](/files/CREA2024-web.pdf) in 2
 {: .recent-news}
 
 <dl class="profile-contact" id="contact" aria-label="Contact">
-  <dt>Email</dt>
-  <dd><a href="mailto:{{ site.author.email }}">{{ site.author.email | replace: '@', ' AT ' | replace: '.edu.hk', ' DOT edu.hk' }}</a></dd>
   <dt>Office</dt>
   <dd>7/F, Lau Ming Wai Academic Building<br>
     City University of Hong Kong<br>
