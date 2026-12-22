@@ -15,7 +15,7 @@ author_profile: true
 
 ## Working Papers
 
-{% include publication-list.html papers=site.data.publications.working_papers %}
+{% include publication-list.html papers=site.data.publications.working_papers hide_bibtex=true %}
 
 <!--
 
