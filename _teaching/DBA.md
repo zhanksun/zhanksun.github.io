@@ -1,14 +1,12 @@
 ---
-title: "Doctor of Business Administration (DBA)"
+title: "FB8003I Methodology for Applied Business Research III"
 collection: teaching
-type: "Doctoral course"
+type: "DBA course"
 permalink: /teaching/DBA/
 venue: "City University of Hong Kong, College of Business"
+date: 2026-01-01
+years: "2026"
 location: "Hong Kong"
 ---
 
-I taught a course in the DBA programme and served on the panel for the DBA Research Development Workshop in September 2024.
-
-## Doctoral Supervision
-
-In February 2025, I began supervising one DBAC student and two IDBA students.
+I taught applied business research methods in the Chinese-language Doctor of Business Administration (DBA) programme.
