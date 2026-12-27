@@ -9,6 +9,11 @@
     padding-block: 1.45rem;
     border-top: 1px solid $border-color;
 
+    &.teaching-item {
+      &:not(:first-of-type) { padding-top: 1.0875rem; }
+      &:not(:last-of-type) { padding-bottom: 1.0875rem; }
+    }
+
     .archive__item-title {
       margin: 0 0 0.3em;
       font-size: 1.15em;

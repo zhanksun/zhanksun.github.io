@@ -9,6 +9,9 @@
     margin: 0;
     padding-block: 0.8rem;
     break-inside: avoid;
+
+    &:not(:first-child) { padding-top: 0.6rem; }
+    &:not(:last-child) { padding-bottom: 0.6rem; }
   }
 
   > li + li { border-top: 1px solid $border-color; }
