@@ -10,7 +10,6 @@ journal_papers:
     link: "https://doi.org/10.1287/mnsc.2017.2855"
     pdf: "/files/Sun-Argon-Ziya_Final.pdf"
     notes:
-      - "Former title: Priority scheduling of jobs with unknown types"
       - "Featured by [Management Science Review](https://www.informs.org/Blogs/ManSci-Blogs/Management-Science-Review/Patient-Triage-and-Prioritization-Under-Austere-Conditions)"
 
   - title: "Topic Modeling on Triage Notes with Semiorthogonal Nonnegative Matrix Factorization"
