@@ -3,6 +3,7 @@ layout: archive
 title: Grants and Awards
 permalink: /awards/
 author_profile: true
+hide_title: true
 image_popup: true
 ---
 

@@ -3,6 +3,7 @@ permalink: /
 title: "About Me"
 excerpt: "Zhankun Sun is an Associate Professor and MBA Program Director at City University of Hong Kong. His research focuses on healthcare and smart-city operations."
 author_profile: true
+hide_title: true
 redirect_from:
   - /about/
   - /about.html
