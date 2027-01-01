@@ -138,11 +138,15 @@
 
 .about-page {
   .sidebar { margin-bottom: 1rem; }
-  .page__title { margin-bottom: 0.4em; }
+  .page__title {
+    font-size: 1.6em;
+    margin-bottom: 0.4em;
+  }
 
   .page__content {
     line-height: 1.55;
 
+    > p, > ul { font-size: 0.8em; }
     p, ul { margin: 0 0 0.85em; }
     #research-interests { margin-bottom: 0.4em; }
     ul { padding-left: 1.35em; }
@@ -152,7 +156,7 @@
       margin: 0.95em 0 0.55em;
       padding: 0;
       border: 0;
-      font-size: 1.22em;
+      font-size: 0.976em;
     }
 
     .recent-news {
@@ -178,7 +182,7 @@
         .news-date {
           position: absolute;
           left: 0;
-          line-height: 1.55rem;
+          line-height: 1.24rem;
         }
       }
     }
