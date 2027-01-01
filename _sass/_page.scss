@@ -16,6 +16,13 @@
     margin-top: 2.7rem;
 
     > :only-child { grid-column: 1 / -1; }
+
+    &:has(.page__title.visually-hidden) {
+      margin-top: 1.75rem;
+
+      // Align the first visible line with the top of the avatar.
+      > .sidebar + * { margin-top: -5px; }
+    }
   }
 }
 

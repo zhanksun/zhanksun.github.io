@@ -133,7 +133,6 @@
 // Keep the homepage biography compact without changing article spacing.
 #main.about-page {
   margin-block: 1rem 1.75rem;
-  @include breakpoint($large) { margin-top: 1.75rem; }
 }
 
 .about-page {
